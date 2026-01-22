@@ -1,0 +1,134 @@
+.plant-dashboard-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background: #f4f7fb;
+    border: 2px solid #d1d9e6;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+    position: relative;
+    min-height: 550px;
+}
+
+.left-panel {
+    min-width: 140px;
+    background: #ffffff;
+    border-right: 2px solid #d1d9e6;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    height: 500px;
+    width: 15%;
+}
+
+.right-panel {
+    min-width: 180px;
+    background: #f9f9f9;
+    border-left: 2px solid #ccc;
+    padding: 10px;
+    overflow-y: auto;
+    height: 500px;
+    width: 20%;
+}
+
+.main-canvas {
+    flex-grow: 1;
+    border-radius: 6px;
+    
+}
+
+.panel-title {
+    text-align: center;
+    color: #003366;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.upload-btn {
+    display: block;
+    margin: 15px auto 0;
+    width: 90%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.info-box {
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-box h4 {
+    color: #003366;
+    margin-bottom: 5px;
+}
+
+.pipe {
+    stroke: #444;
+    stroke-width: 4;
+    stroke-linecap: round;
+}
+
+.flow-line {
+    stroke: #ff6600;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+.connector-anchor {
+    fill: #3B82F6;
+    stroke: #1D4ED8;
+    r: 8;
+    cursor: crosshair;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.connector-anchor:hover {
+    opacity: 1;
+    r: 10;
+}
+
+.darkmode-btn {
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background: #f4f4f4;
+    font-weight: 600;
+}
+
+.plant-dashboard-container.dark {
+    background: #1e1e1e;
+}
+
+.plant-dashboard-container.dark .left-panel,
+.plant-dashboard-container.dark .right-panel,
+.plant-dashboard-container.dark .info-box {
+    background: #2b2b2b;
+    border-color: #444;
+    color: #f0f0f0;
+}
+
+.plant-dashboard-container.dark .panel-title,
+.plant-dashboard-container.dark .info-box h4 {
+    color: #f0f0f0;
+}
+
+.plant-dashboard-container.dark .upload-btn {
+    background: #444;
+    color: #f0f0f0;
+    border-color: #666;
+}
+
+.plant-dashboard-container.dark .connector-anchor {
+    fill: #1D4ED8;
+    stroke: #3B82F6;
+}
